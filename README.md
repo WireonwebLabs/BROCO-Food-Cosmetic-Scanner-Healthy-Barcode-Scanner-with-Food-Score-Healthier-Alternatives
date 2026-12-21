@@ -8,7 +8,11 @@ No account Needed. No subscription. No tracking.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a1343aaf-89d6-4958-a165-477b19e975ad" width="100%" alt="Vehox AI car scanner and vehicle identifier app banner">
- 
+
+  <img src="https://github.com/user-attachments/assets/bc03c2c3-9dc0-40b5-ac7b-2324f675596e" width="230" alt="screenshot 1">
+  <img src="https://github.com/user-attachments/assets/8542bb93-3fcc-49a5-86fd-f9f3c5dc3b8d" width="230" alt="screenshot 2">
+  <img src="https://github.com/user-attachments/assets/6b70b4e6-35b0-4c1e-bc08-f940c50be343" width="230" alt="screenshot 3">
+  <img src="https://github.com/user-attachments/assets/d606cff7-afad-4640-b91f-4f0ac9227716" width="230" alt="screenshot 4">
 </p>
 
 ## Features
