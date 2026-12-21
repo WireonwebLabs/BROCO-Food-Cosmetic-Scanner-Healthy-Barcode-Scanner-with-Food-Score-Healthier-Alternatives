@@ -1,1 +1,45 @@
-# BROCO-Food-Cosmetic-Scanner
+# BROCO: Food & Cosmetic Scanner, Healthy Barcode Scanner with Food Score & Healthier Alternatives
+
+**BROCO** is a free healthy food scanner for Android. Scan any product barcode to see a simple food score, the sugar and salt, additives, allergens and **healthier alternatives** in the same category, in seconds, right in the shop aisle.
+
+No account Needed. No subscription. No tracking.
+
+[**Download BROCO App**](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner/releases/latest)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a1343aaf-89d6-4958-a165-477b19e975ad" width="100%" alt="Vehox AI car scanner and vehicle identifier app banner">
+ 
+</p>
+
+## Features
+
+- **Scan anything:** use the live camera, a photo, or type the barcode by hand.
+- **Food score:** one clear score, with the good points and the things to watch explained in plain words.
+- **Sugar, salt, additives and allergens:** see what is inside a product at a glance.
+- **Healthier alternatives:** find better choices in the same category and save your favorites.
+- **Scan history:** every scan is saved on your phone, searchable and easy to clean up.
+- **Works offline:** your history is still there without a signal.
+- **Private by default:** no sign-up needed, with optional backup only if you want it.
+
+## Who it is for
+
+Shoppers, parents, people watching their sugar or salt, and anyone with food allergies who wants to eat and shop smarter.
+
+## How to install
+
+1. Download the APK from the [latest release](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner/releases/latest).
+2. Open it on your Android phone.
+3. If asked, allow installation from unknown sources. This is normal for an app installed outside a store.
+4. Open BROCO and scan your first product.
+
+## FAQ
+
+**Is BROCO free?** Yes, with no account Needed or subscription needed.
+
+**Does it need internet?** Your scan history works offline.
+
+**Is it medical advice?** No. It is a shopping aid. Product information comes from public food databases, so always check the physical label, especially for allergies.
+
+---
+
+<sub>Keywords: food scanner app, barcode scanner, healthy food scanner, food score, nutrition scanner, ingredient checker, additives checker, allergen scanner, healthier alternatives, cosmetic scanner, sugar and salt checker</sub>
