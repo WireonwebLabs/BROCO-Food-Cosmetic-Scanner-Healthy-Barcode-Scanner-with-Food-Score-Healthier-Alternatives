@@ -1,18 +1,23 @@
-# BROCO: Food & Cosmetic Scanner, Healthy Barcode Scanner with Food Score & Healthier Alternatives
-
-**BROCO** is a free healthy food scanner for Android. Scan any product barcode to see a simple food score, the sugar and salt, additives, allergens and **healthier alternatives** in the same category, in seconds, right in the shop aisle.
-
-No account Needed. No subscription. No tracking.
-
-[**Download BROCO App**](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner/releases/latest)
+<p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a1343aaf-89d6-4958-a165-477b19e975ad" width="100%" alt="Vehox AI car scanner and vehicle identifier app banner">
+  <img src="https://wireonweblabs.netlify.app/app-backup/broco/assets/icon.png" width="96" alt="BROCO app icon" />
+</p>
 
-  <img src="https://github.com/user-attachments/assets/bc03c2c3-9dc0-40b5-ac7b-2324f675596e" width="230" alt="screenshot 1">
-  <img src="https://github.com/user-attachments/assets/8542bb93-3fcc-49a5-86fd-f9f3c5dc3b8d" width="230" alt="screenshot 2">
-  <img src="https://github.com/user-attachments/assets/6b70b4e6-35b0-4c1e-bc08-f940c50be343" width="230" alt="screenshot 3">
-  <img src="https://github.com/user-attachments/assets/d606cff7-afad-4640-b91f-4f0ac9227716" width="230" alt="screenshot 4">
+<h1 align="center">BROCO: Food & Cosmetic Scanner, Healthy Barcode Scanner with Food Score & Healthier Alternatives</h1>
+
+<p align="center">**BROCO** is a free healthy food scanner for Android. Scan any product barcode to see a simple food score, the sugar and salt, additives, allergens and **healthier alternatives** in the same category, in seconds, right in the shop aisle.</p>
+
+<p align="center">No account Needed. No subscription. No tracking.</p>
+
+<p align="center">[**Download BROCO App**](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/releases/download/v1.0.0/broco-v1.apk) · [All releases](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/releases) · [Website](https://wireonweblabs.netlify.app/app/broco)</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a1343aaf-89d6-4958-a165-477b19e975ad" width="100%" alt="BROCO banner" />
+  <img src="https://github.com/user-attachments/assets/bc03c2c3-9dc0-40b5-ac7b-2324f675596e" width="230" alt="BROCO screenshot 1" />
+  <img src="https://github.com/user-attachments/assets/8542bb93-3fcc-49a5-86fd-f9f3c5dc3b8d" width="230" alt="BROCO screenshot 2" />
+  <img src="https://github.com/user-attachments/assets/6b70b4e6-35b0-4c1e-bc08-f940c50be343" width="230" alt="BROCO screenshot 3" />
+  <img src="https://github.com/user-attachments/assets/d606cff7-afad-4640-b91f-4f0ac9227716" width="230" alt="BROCO screenshot 4" />
 </p>
 
 ## Features
@@ -31,10 +36,10 @@ Shoppers, parents, people watching their sugar or salt, and anyone with food all
 
 ## How to install
 
-1. Download the APK from the [latest release](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner/releases/latest).
+1. Download the APK from the [latest release](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/releases/latest).
 2. Open it on your Android phone.
 3. If asked, allow installation from unknown sources. This is normal for an app installed outside a store.
-4. Open BROCO and scan your first product.
+4. Open BROCO and start.
 
 ## FAQ
 
@@ -46,4 +51,4 @@ Shoppers, parents, people watching their sugar or salt, and anyone with food all
 
 ---
 
-<sub>Keywords: food scanner app, barcode scanner, healthy food scanner, food score, nutrition scanner, ingredient checker, additives checker, allergen scanner, healthier alternatives, cosmetic scanner, sugar and salt checker</sub>
+<sub>food scanner app, barcode scanner, healthy food scanner, food score, nutrition scanner, ingredient checker, additives checker, allergen scanner, healthier alternatives, cosmetic scanner, sugar and salt checker: food scanner app, barcode scanner, healthy food scanner, food score, nutrition scanner, ingredient checker, additives checker, allergen scanner, healthier alternatives, cosmetic scanner, sugar and salt checker</sub>
