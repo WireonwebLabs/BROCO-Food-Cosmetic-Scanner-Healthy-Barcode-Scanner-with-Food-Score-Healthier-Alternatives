@@ -1,16 +1,18 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="https://wireonweblabs.netlify.app/app-backup/broco/assets/icon.png" width="96" alt="BROCO app icon" />
+  <img src="https://wireonweblabs.netlify.app/app-backup/broco/assets/icon.png" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="BROCO app icon" />
 </p>
 
 <h1 align="center">BROCO: Food & Cosmetic Scanner, Healthy Barcode Scanner with Food Score & Healthier Alternatives</h1>
 
-<p align="center">**BROCO** è uno scanner alimentare sano e gratuito per Android. Scansiona il codice a barre di un prodotto per vedere in pochi secondi, direttamente al supermercato, un punteggio chiaro, zucchero e sale, additivi, allergeni e **alternative più sane** della stessa categoria.</p>
+<p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/total?style=flat-square" alt="Downloads" /></p>
 
-<p align="center">Nessun account. Nessun abbonamento. Nessun tracciamento.</p>
+**BROCO** è uno scanner alimentare sano e gratuito per Android. Scansiona il codice a barre di un prodotto per vedere in pochi secondi, direttamente al supermercato, un punteggio chiaro, zucchero e sale, additivi, allergeni e **alternative più sane** della stessa categoria.
 
-<p align="center">[**Scarica BROCO App**](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/releases/download/v1.0.0/broco-v1.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/releases) · [Sito web](https://wireonweblabs.netlify.app/app/broco)</p>
+*Nessun account. Nessun abbonamento. Nessun tracciamento.*
+
+[**⬇ Scarica BROCO App**](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/releases/download/v1.0.0/broco-v1.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/BROCO-Food-Cosmetic-Scanner-Healthy-Barcode-Scanner-with-Food-Score-Healthier-Alternatives/releases) · [Sito web](https://wireonweblabs.netlify.app/app/broco)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a1343aaf-89d6-4958-a165-477b19e975ad" width="100%" alt="BROCO banner" />
